@@ -1,3 +1,4 @@
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -58,4 +59,47 @@ button:hover {
 
 #reset:hover {
   background: #52634C;
+}
+
+/* VR Controls */
+#vrControls {
+  border-top: 1px solid #D8C8B8;
+  margin-top: 12px;
+  padding-top: 10px;
+}
+
+#enter {
+  width: 100%;
+  background: #6F8068;
+}
+
+#recenter {
+  background: #A87950;
+}
+
+#exit {
+  background: #79583D;
+}
+
+#status {
+  font-size: 11px;
+  color: #79583D;
+  margin: 7px 2px 0;
+}
+
+/* Hide elements */
+[hidden] {
+  display: none !important;
+}
+
+/* Small screens */
+@media (max-width: 600px) {
+  .controls {
+    width: 190px;
+    padding: 10px;
+  }
+
+  .controls h2 {
+    font-size: 15px;
+  }
 }

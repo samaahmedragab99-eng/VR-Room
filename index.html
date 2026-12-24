@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -14,33 +15,46 @@
 
   <!-- Interactive Controls -->
   <div class="controls">
-    <h2>Bedroom Design Controls</h2>
 
-    <div class="control-group">
-      <p>Wall Color</p>
-      <button id="wallA">Cream</button>
-      <button id="wallB">Sage Green</button>
+    <div id="design">
+      <h2>Bedroom Design Controls</h2>
+
+      <div class="control-group">
+        <p>Wall Color</p>
+        <button id="wallA">Cream</button>
+        <button id="wallB">Sage Green</button>
+      </div>
+
+      <div class="control-group">
+        <p>Bed Fabric</p>
+        <button id="bedA">Beige</button>
+        <button id="bedB">Soft Blue</button>
+      </div>
+
+      <div class="control-group">
+        <p>Bedroom Layout</p>
+        <button id="layoutA">Layout A</button>
+        <button id="layoutB">Layout B</button>
+      </div>
+
+      <button id="reset">Reset Design</button>
     </div>
 
-    <div class="control-group">
-      <p>Bed Fabric</p>
-      <button id="bedA">Beige</button>
-      <button id="bedB">Soft Blue</button>
+    <!-- VR Controls -->
+    <div id="vrControls">
+      <button id="enter">Enter VR</button>
+      <button id="recenter" hidden>Recenter</button>
+      <button id="exit" hidden>Exit VR</button>
+      <p id="status">Normal View</p>
     </div>
 
-    <div class="control-group">
-      <p>Bedroom Layout</p>
-      <button id="layoutA">Layout A</button>
-      <button id="layoutB">Layout B</button>
-    </div>
-
-    <button id="reset">Reset Design</button>
   </div>
 
   <!-- 3D Bedroom -->
-  <a-scene>
+  <a-scene vr-mode-ui="enabled: false">
 
     <a-entity light="type: ambient; intensity: 0.8"></a-entity>
+
     <a-entity light="type: directional; intensity: 0.7"
               position="-2 4 3"></a-entity>
 
@@ -144,7 +158,7 @@
            width="0.12" height="1.3" depth="0.06"
            color="#A87950"></a-box>
 
-    <!-- Two-Door Wardrobe on Right Wall -->
+    <!-- Two-Door Wardrobe -->
     <a-box position="2.02 1.2 -1.35"
            width="0.8" height="2.4" depth="1.6"
            color="#A87950"></a-box>
@@ -167,8 +181,9 @@
            color="#5C4633"></a-box>
 
     <!-- Camera -->
-    <a-camera position="0 1.6 0"
-              look-controls
+    <a-camera id="view"
+              position="0 1.6 0"
+              look-controls="magicWindowTrackingEnabled: false"
               wasd-controls="acceleration: 18">
     </a-camera>
 
