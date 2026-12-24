@@ -1,4 +1,3 @@
-
 body {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -58,6 +57,50 @@ button:hover {
 }
 
 #reset:hover {
+  background: #52634C;
+}
+
+/* Camera Movement Controls */
+#movementControls {
+  border-top: 1px solid #D8C8B8;
+  margin-top: 12px;
+  padding-top: 10px;
+  text-align: center;
+}
+
+#movementControls p {
+  font-size: 13px;
+  font-weight: bold;
+  color: #79583D;
+  margin: 0 0 8px;
+}
+
+.arrow-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.arrow-button {
+  width: 42px;
+  height: 35px;
+  font-size: 15px;
+  background: #A87950;
+  margin: 2px;
+}
+
+.arrow-button:hover {
+  background: #79583D;
+}
+
+#cameraReset {
+  width: 140px;
+  background: #6F8068;
+  margin-top: 7px;
+  font-weight: bold;
+}
+
+#cameraReset:hover {
   background: #52634C;
 }
 

@@ -1,3 +1,69 @@
+/* =================================
+   CAMERA MOVEMENT CONTROLS
+================================= */
+
+const view = document.getElementById("view");
+
+const startPosition = {
+  x: 0,
+  y: 1.6,
+  z: 0
+};
+
+const moveStep = 0.25;
+
+function moveCamera(direction) {
+
+  const position = view.object3D.position;
+
+  if (direction === "up") {
+    position.z -= moveStep;
+  }
+
+  if (direction === "down") {
+    position.z += moveStep;
+  }
+
+  if (direction === "left") {
+    position.x -= moveStep;
+  }
+
+  if (direction === "right") {
+    position.x += moveStep;
+  }
+
+}
+
+document.getElementById("moveUp").addEventListener("click", function () {
+  moveCamera("up");
+});
+
+document.getElementById("moveDown").addEventListener("click", function () {
+  moveCamera("down");
+});
+
+document.getElementById("moveLeft").addEventListener("click", function () {
+  moveCamera("left");
+});
+
+document.getElementById("moveRight").addEventListener("click", function () {
+  moveCamera("right");
+});
+
+
+/* =================================
+   CAMERA RESET
+================================= */
+
+document.getElementById("cameraReset").addEventListener("click", function () {
+
+  view.object3D.position.set(
+    startPosition.x,
+    startPosition.y,
+    startPosition.z
+  );
+
+});
 
 
 /* =================================
@@ -78,8 +144,6 @@ const recenterButton = document.getElementById("recenter");
 
 const designPanel = document.getElementById("design");
 const statusText = document.getElementById("status");
-
-const view = document.getElementById("view");
 
 scene.addEventListener("loaded", function () {
 
