@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #FFF5E6;
+}
+
+/* Controls Panel */
+.controls {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  z-index: 10;
+  width: 220px;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2);
+}
+
+.controls h2 {
+  font-size: 17px;
+  color: #79583D;
+  margin-top: 0;
+}
+
+.control-group {
+  margin-bottom: 12px;
+}
+
+.control-group p {
+  font-size: 13px;
+  font-weight: bold;
+  color: #79583D;
+  margin-bottom: 6px;
+}
+
+/* Buttons */
+button {
+  border: none;
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin: 2px;
+  background: #A87950;
+  color: white;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+button:hover {
+  background: #79583D;
+}
+
+#reset {
+  width: 100%;
+  background: #6F8068;
+  margin-top: 5px;
+}
+
+#reset:hover {
+  background: #52634C;
+}
